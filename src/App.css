@@ -1,16 +1,39 @@
-
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{ 
+
+html, body {
+    width: 100%;
     min-height: 100vh;
-    min-width: 100vw;
-    background-color: #828181;
+    background-color: #acaaaa;
+    overflow-x: hidden;
+    scrollbar-width: none;
 }
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    display: block;
+}
+
+#root {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
 .card-container {
-    display: flex;
-    flex-wrap: wrap;
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 360px);
+    justify-content: center;
+    align-content: start;
     background-color: #acaaaa;
 }
